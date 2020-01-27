@@ -13,11 +13,13 @@ This step-by-step guide is intended for the App Space at DSAG Technologie Tage 2
 * In real scenarios you need to train the SAP Leonardo Machine Learning Foundation - Functional Services in order to recognize the specific product categories intended.
 
 ## Already Processed Steps
-1. [Register and connect C4C system to Kyma runtime](https://github.com/a-thaler/dsag-tt-2020/wiki/1.-Register-and-connect-C4C-system-to-Kyma-runtime).
+These steps have been already taken care of. You can have a look on what is required to connect a SAP Cloud for Customer to a Kyma runtime so that events can be published and APIs can be called. But in this tutorial, you don't have to do it yourself.
+[Register and connect C4C system to Kyma runtime](https://github.com/a-thaler/dsag-tt-2020/wiki/1.-Register-and-connect-C4C-system-to-Kyma-runtime).
 
 ## Steps To Process
 1. [Develop, configure and deploy the Ticket Classification extension in Kyma runtime](https://github.com/a-thaler/dsag-tt-2020/wiki/2.-Develop,-configure-and-deploy-the-Ticket-Classification-extension-in-Kyma-runtime).
 1. [Test the Ticket Classification extension](https://github.com/a-thaler/dsag-tt-2020/wiki/3.-Test-the-Ticket-Classification-extension).
+1. [Final clean-up](https://github.com/a-thaler/dsag-tt-2020/wiki/4.-Final-clean-up)
 
 
 ***
