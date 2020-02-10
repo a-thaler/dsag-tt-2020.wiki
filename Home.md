@@ -19,7 +19,7 @@ These steps have been already taken care of. You can have a look on what is requ
 ## Steps To Process
 1. [Develop, configure and deploy the Ticket Classification extension in Kyma runtime](https://github.com/a-thaler/dsag-tt-2020/wiki/2.-Develop,-configure-and-deploy-the-Ticket-Classification-extension-in-Kyma-runtime).
 1. [Test the Ticket Classification extension](https://github.com/a-thaler/dsag-tt-2020/wiki/3.-Test-the-Ticket-Classification-extension).
-1. [Final clean-up](https://github.com/a-thaler/dsag-tt-2020/wiki/4.-Final-clean-up)
+1. [Final steps](https://github.com/a-thaler/dsag-tt-2020/wiki/4.-Final-steps)
 
 
 ***
