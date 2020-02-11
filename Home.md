@@ -23,4 +23,4 @@ Ask Andreas Thaler (in a blue Kyma T-Shirt) for the hand-out of this tutorial.
 
 
 ***
-[Next >](https://github.com/a-thaler/dsag-tt-2020/wiki/1.-Register-and-connect-C4C-system-to-Kyma-runtime)
+[Next >](https://github.com/a-thaler/dsag-tt-2020/wiki/2.-Develop,-configure-and-deploy-the-Ticket-Classification-extension-in-Kyma-runtime)
