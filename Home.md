@@ -13,8 +13,7 @@ This step-by-step guide is intended for the App Space at DSAG Technologie Tage 2
 * In real scenarios you need to train the SAP Leonardo Machine Learning Foundation - Functional Services in order to recognize the specific product categories intended.
 
 ## Already Processed Steps
-These steps have been already taken care of. You can have a look on what is required to connect a SAP Cloud for Customer to a Kyma runtime so that events can be published and APIs can be called. But in this tutorial, you don't have to do it yourself.
-[Register and connect C4C system to Kyma runtime](https://github.com/a-thaler/dsag-tt-2020/wiki/1.-Register-and-connect-C4C-system-to-Kyma-runtime).
+The steps described in [Register and connect C4C system to Kyma runtime](https://github.com/a-thaler/dsag-tt-2020/wiki/1.-Register-and-connect-C4C-system-to-Kyma-runtime) have been already taken care of. You can have a look on what is required to connect a SAP Cloud for Customer to a Kyma runtime so that events can be published and APIs can be called. But in this tutorial, you don't have to do it yourself.
 
 ## Steps To Process
 Ask Andreas Thaler (in a blue Kyma T-Shirt) for the hand-out of this tutorial.
